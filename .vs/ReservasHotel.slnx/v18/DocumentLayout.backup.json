@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dropbox\\upbtecluis\\poo\\ProyectosC#\\ReservasHotel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E0BE183-9562-7578-B668-049F90EA6C45}|ReservasHotel\\ReservasHotel.csproj|d:\\dropbox\\upbtecluis\\poo\\proyectosc#\\reservashotel\\reservashotel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E0BE183-9562-7578-B668-049F90EA6C45}|ReservasHotel\\ReservasHotel.csproj|solutionrelative:reservashotel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Dropbox\\upbtecluis\\poo\\ProyectosC#\\ReservasHotel\\ReservasHotel\\Program.cs",
+              "RelativeDocumentMoniker": "ReservasHotel\\Program.cs",
+              "ToolTip": "D:\\Dropbox\\upbtecluis\\poo\\ProyectosC#\\ReservasHotel\\ReservasHotel\\Program.cs",
+              "RelativeToolTip": "ReservasHotel\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T23:17:08.05Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

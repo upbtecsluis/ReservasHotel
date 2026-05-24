@@ -1,0 +1,14 @@
+D:\Dropbox\upbtecluis\poo\ProyectosC#\ReservasHotel\ReservasHotel\bin\Debug\net10.0\ReservasHotel.exe
+D:\Dropbox\upbtecluis\poo\ProyectosC#\ReservasHotel\ReservasHotel\bin\Debug\net10.0\ReservasHotel.deps.json
+D:\Dropbox\upbtecluis\poo\ProyectosC#\ReservasHotel\ReservasHotel\bin\Debug\net10.0\ReservasHotel.runtimeconfig.json
+D:\Dropbox\upbtecluis\poo\ProyectosC#\ReservasHotel\ReservasHotel\bin\Debug\net10.0\ReservasHotel.dll
+D:\Dropbox\upbtecluis\poo\ProyectosC#\ReservasHotel\ReservasHotel\bin\Debug\net10.0\ReservasHotel.pdb
+D:\Dropbox\upbtecluis\poo\ProyectosC#\ReservasHotel\ReservasHotel\obj\Debug\net10.0\ReservasHotel.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dropbox\upbtecluis\poo\ProyectosC#\ReservasHotel\ReservasHotel\obj\Debug\net10.0\ReservasHotel.AssemblyInfoInputs.cache
+D:\Dropbox\upbtecluis\poo\ProyectosC#\ReservasHotel\ReservasHotel\obj\Debug\net10.0\ReservasHotel.AssemblyInfo.cs
+D:\Dropbox\upbtecluis\poo\ProyectosC#\ReservasHotel\ReservasHotel\obj\Debug\net10.0\ReservasHotel.csproj.CoreCompileInputs.cache
+D:\Dropbox\upbtecluis\poo\ProyectosC#\ReservasHotel\ReservasHotel\obj\Debug\net10.0\ReservasHotel.dll
+D:\Dropbox\upbtecluis\poo\ProyectosC#\ReservasHotel\ReservasHotel\obj\Debug\net10.0\refint\ReservasHotel.dll
+D:\Dropbox\upbtecluis\poo\ProyectosC#\ReservasHotel\ReservasHotel\obj\Debug\net10.0\ReservasHotel.pdb
+D:\Dropbox\upbtecluis\poo\ProyectosC#\ReservasHotel\ReservasHotel\obj\Debug\net10.0\ReservasHotel.genruntimeconfig.cache
+D:\Dropbox\upbtecluis\poo\ProyectosC#\ReservasHotel\ReservasHotel\obj\Debug\net10.0\ref\ReservasHotel.dll
