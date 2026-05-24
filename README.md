@@ -1,4 +1,4 @@
-# Sistema de Reservas de Hotel
+# Sistema de Reservas de Hotel para el taller 3
 
 Sistema en consola desarrollado en C# con Programación Orientada a Objetos.
 
@@ -23,6 +23,6 @@ Sistema en consola desarrollado en C# con Programación Orientada a Objetos.
 - Reserva * ↔ * Servicio
 - Reserva 1 → 1 Cobro
 
-## Estuduante
+## Estudiante
 
 Luis Roberto Silva Fuentes
